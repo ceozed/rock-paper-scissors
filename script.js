@@ -24,7 +24,7 @@ function getComputerChoice() {
 
 
 function playRound(humanChoice, computerChoice) {
-        humanChoice = humanChoice.toLowerCase();
+        if (humanScore === 5 || computerScore === 5) return;
 
         if (humanChoice === computerChoice) {
            results.textContent = "It's a tie! You both picked " + humanChoice;
@@ -49,10 +49,19 @@ function playRound(humanChoice, computerChoice) {
         }
     
         score.textContent = `You: ${humanScore} - Computer: ${computerScore}`;
+
+
+
+
+if (humanScore === 5) {
+    results.textContent = "You won the game!";
 }
 
+if (computerScore === 5) {
+    results.textContent = "Computer won the game!";
+}
 
-
+}
 
 
     const rockBtn = document.querySelector("#rock");
