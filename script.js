@@ -1,15 +1,9 @@
-console.log("hello world");
-
-
-
-
 let humanScore = 0;
 let computerScore = 0;
 
 function getComputerChoice() {
     const number = Math.random();
 
-    
 
         if (number <  0.33) {
     return "rock";
@@ -19,22 +13,10 @@ function getComputerChoice() {
     return "scissors";
 }  
         
-
-
-
 }
 
 
-function getHumanChoice() {
-    const choice = prompt("Rock, paper, or scissors?");
-    return choice;
-}
-
-function playGame() {
-    let humanScore = 0;
-    let computerScore = 0;
-
-    function playRound(humanChoice, computerChoice) {
+function playRound(humanChoice, computerChoice) {
         humanChoice = humanChoice.toLowerCase();
 
         if (humanChoice === computerChoice) {
@@ -60,21 +42,23 @@ function playGame() {
         }
     }
 
-    playRound(getHumanChoice(), getComputerChoice());
-    playRound(getHumanChoice(), getComputerChoice());
-    playRound(getHumanChoice(), getComputerChoice());
-    playRound(getHumanChoice(), getComputerChoice());
-    playRound(getHumanChoice(), getComputerChoice());
+    
 
-    console.log("Final score: You " + humanScore + " - Computer " + computerScore);
+    const rockBtn = document.querySelector("#rock");
 
-    if (humanScore > computerScore) {
-        console.log("You won the game!");
-    } else if (computerScore > humanScore) {
-        console.log("You lost the game!");
-    } else {
-        console.log("The game is a tie!");
-    }
-}
+rockBtn.addEventListener("click", () => {
+    playRound("rock", getComputerChoice());
+});
+    
+    const paperBtn = document.querySelector("#paper");
 
-playGame();
+rockBtn.addEventListener("click", () => {
+    playRound("paper", getComputerChoice());
+});
+
+
+const scissorsBtn = document.querySelector("#scissors");
+
+rockBtn.addEventListener("click", () => {
+    playRound("scissors", getComputerChoice());
+});
