@@ -3,18 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
+    <title>Rock Paper Scissors</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        h1 { font-size: 3rem; margin: 0; }
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+        button {
+            font-size: 1.75rem;
+            padding: 20px 36px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+        #results { font-size: 2rem; }
+        #score { font-size: 1.5rem; }
+    </style>
 </head>
 <body>
-    
-      <button id="rock">Rock</button>
-     <button id="paper">Paper</button> 
-      <button id="scissors">Scissors</button>
+    <h1>Rock Paper Scissors</h1>
+    <div class="buttons">
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissors">Scissors</button>
+    </div>
+    <div id="results"></div>
+    <div id="score"></div>
 
-
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
